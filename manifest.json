@@ -1,0 +1,9 @@
+{
+  "id": "selah-exporter",
+  "name": "Selah Exporter",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Export notes, folders or the whole vault as a Selah pack.",
+  "author": "El3ctricFX",
+  "isDesktopOnly": true
+}
